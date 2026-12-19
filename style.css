@@ -21,6 +21,19 @@ footer p {
 
 a {
   display: block;
+  color: rgb(93, 62, 5);
+}
+
+aside {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 12vw;
+  height: 100vh;
+  padding: 25px 10px;
+  background-color: rgb(60, 41, 6);
+  color: rgb(151, 120, 18);
+  border-right: 8px dotted rgb(200, 158, 17);
 }
 
 .drawer {
