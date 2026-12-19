@@ -37,8 +37,8 @@ a {
 
 main {
   position: relative;
-  width: 460px;
-  height: 260px;
+  width: 680px;
+  height: 360px;
   margin: 170px auto;
 }
 
@@ -51,6 +51,31 @@ section {
   background-image: url("https://www.transparenttextures.com/patterns/purty-wood.png");
   border: 7px solid rgb(93, 62, 5);
   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+.notebook {
+  width: 170px;
+  height: 205px;
+  margin: 0 auto;
+  background-color: #eedfb2;
+  border-left: 6px dashed #976123;
+  padding: 28px 16px 20px 22px;
+  rotate: 2deg;
+  border-radius: 4px;
+  box-shadow:
+    inset 14px 0 18px -10px rgba(0, 0, 0, 0.4),
+    0 6px 14px rgba(0, 0, 0, 0.4);
+}
+
+.notebook h2 {
+  margin: 0 0 12px;
+  font-size: 1.3rem;
+}
+
+.notebook p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 24px;
 }
 
 aside {
@@ -69,7 +94,7 @@ aside {
 aside h2 {
   margin: 0;
   margin-bottom: 20px;
-  font-size: 5ch;
+  font-size: 2rem;
 }
 
 aside a {
