@@ -30,10 +30,30 @@ aside {
   left: 0;
   width: 12vw;
   height: 100vh;
-  padding: 25px 10px;
-  background-color: rgb(60, 41, 6);
-  color: rgb(151, 120, 18);
+  padding: 25px 20px;
+  background: rgb(60, 41, 6);
+  color: rgb(200, 158, 17);
   border-right: 8px dotted rgb(200, 158, 17);
+  text-align: left;
+}
+
+aside h2 {
+  margin: 0;
+  margin-bottom: 20px;
+  font-size: 5ch;
+}
+
+aside a {
+  text-decoration: none;
+  color: rgb(200, 158, 17);
+  font-weight: bold;
+  margin-top: 10px;
+  padding: 5px 10px;
+}
+
+aside a:hover {
+  background: rgb(200, 158, 17);
+  color: rgb(60, 41, 6);
 }
 
 .drawer {
