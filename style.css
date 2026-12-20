@@ -46,8 +46,8 @@ a:hover {
 
 main {
   position: relative;
-  width: 680px;
-  height: 360px;
+  width: 780px;
+  height: 520px;
   margin: 170px auto;
 }
 
@@ -163,7 +163,7 @@ aside a:hover {
 
 #top-right-drawer {
   top: -15px;
-  left: 420px;
+  left: 460px;
   width: 200px;
   transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
@@ -174,6 +174,20 @@ aside a:hover {
 
 #top-right-drawer:hover {
   transform: translateY(-145px);
+}
+
+#right-drawer {
+  top: 25px;
+  right: -15px;
+  transition: transform 1.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+#right-drawer figure {
+  rotate: -1deg;
+}
+
+#right-drawer:hover {
+  transform: translateX(335px);
 }
 
 blockquote {
