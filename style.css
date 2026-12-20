@@ -35,6 +35,15 @@ a {
   color: rgb(93, 62, 5);
 }
 
+a:hover {
+  text-decoration: underline;
+  text-decoration-style: double;
+}
+
+::selection {
+  background: rgb(255, 162, 138);
+}
+
 main {
   position: relative;
   width: 680px;
