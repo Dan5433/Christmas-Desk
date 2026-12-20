@@ -235,3 +235,25 @@ figcaption {
   font-size: 0.8rem;
   margin-top: 4px;
 }
+
+footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  list-style: none;
+}
+
+footer nav ul li,
+footer nav ul li a {
+  display: inline;
+}
+
+footer nav ul li:not(:last-child)::after {
+  content: "\2022";
+  margin: 0 10px;
+}
+
+footer nav ul {
+  padding: 0;
+  margin: 0;
+}
