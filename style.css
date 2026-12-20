@@ -126,21 +126,30 @@ aside a:hover {
 #top-drawer {
   top: -15px;
   left: 80px;
-  transition: transform 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+#top-drawer figure {
+  rotate: -4deg;
 }
 
 #top-drawer:hover {
   transform: translateY(-155px);
 }
 
-#top-right-drawer {
-  top: -15px;
-  left: 440px;
-  transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+#left-drawer {
+  top: 85px;
+  left: -15px;
+  width: 200px;
+  transition: transform 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
 
-#top-right-drawer:hover {
-  transform: translateY(-115px);
+#left-drawer article {
+  rotate: 3deg;
+}
+
+#left-drawer:hover {
+  transform: translateX(-170px);
 }
 
 article,
