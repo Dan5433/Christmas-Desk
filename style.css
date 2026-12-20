@@ -61,9 +61,14 @@ section {
   background-image: url("https://www.transparenttextures.com/patterns/purty-wood.png");
   border: 7px solid rgb(93, 62, 5);
   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
 }
 
 .notebook {
+  position: relative;
+  right: 80px;
+  bottom: 40px;
   width: 170px;
   height: 205px;
   margin: 0 auto;
